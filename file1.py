@@ -1,1 +1,1 @@
-print("Hello world")
+print("скрипт из мастера")
